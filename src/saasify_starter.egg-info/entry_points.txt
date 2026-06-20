@@ -1,2 +1,0 @@
-[console_scripts]
-saasify = saasify.cli:main
